@@ -1,0 +1,14 @@
+{
+  "name": "poke-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:client": "pnpm --filter poke-client start",
+    "dev:server": "pnpm --filter poke-server dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
